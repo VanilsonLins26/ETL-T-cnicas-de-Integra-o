@@ -41,6 +41,8 @@ htmlcov/
 .tox/
 .nox/
 .coverage
+*.cvs
+*.parquet
 .coverage.*
 .cache
 nosetests.xml
