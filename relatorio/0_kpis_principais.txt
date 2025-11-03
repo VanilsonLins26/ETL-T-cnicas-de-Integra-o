@@ -1,0 +1,5 @@
+--- KPIs Principais do Relatório ---
+Total de Empresas Únicas (CNPJ Raiz): 1511209
+Total de Estabelecimentos (CNPJ): 1642583
+Setor com Maior N° de Empresas: COMÉRCIO E REPARAÇÃO DE VEÍCULOS (434853 empresas)
+UF com Maior N° de Empresas: SP (296125 empresas)

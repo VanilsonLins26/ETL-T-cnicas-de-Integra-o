@@ -2,7 +2,6 @@ import pandas as pd
 import glob
 import os
 
-# --- Configuração ---
 INPUT_PATH = 'data_input/'
 BRONZE_PATH = 'bronze/favorecidos_raw.parquet'
 CSV_SEP = ';' 
